@@ -1,4 +1,4 @@
-<h1 align="center">👨🏻‍💻 Languages</h1>
+<h1 align="center">👨🏻‍💻 Programming languages and tools</h1>
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=c,html,css,js,php,mysql,bash,git" alt="My Skills" />
